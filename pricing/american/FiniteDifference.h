@@ -1,5 +1,6 @@
 #pragma once
 
+#include <boost/shared_ptr.hpp>
 #include "FiniteDifferenceScheme.h"
 #include "StepCondition.h"
 

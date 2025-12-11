@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+american_option_fdm
+main
+european_option
+
+# Build artifacts
+*.a
+*.so
+*.dylib
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+Icon*
+
+# Temporary files
+*.tmp
+*.temp
+
+# CSV output files
+*.csv
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.pdf
+
+# Backup files
+*~
+*.bak

@@ -8,9 +8,9 @@ SELF = basic.mk
 
 CC = g++
 #DEBUG = -O2 -Wall
-DEBUG = -Wall
+DEBUG = -Wall -g
 CFLAGS = $(DEBUG)
-INC_FLAGS = -I./
+INC_FLAGS = -I./ -I/opt/homebrew/opt/boost/include
 
 SDE_WA_SRC =  $(wildcard *.cpp)
 SDE_WA_OBJS =  $(SDE_WA_SRC:.cpp=.o)
